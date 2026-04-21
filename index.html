@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chilli Chatkara | Relish the Taste of India</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+    <!-- Using a public fontawesome kit for demonstration or cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="user_logo.png" alt="Chilli Chatkara Logo">
+            Chilli <span>Chatkara</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+            <a href="login.html" class="btn btn-primary">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Relish the <span>Taste of India</span></h1>
+            <p>Experience the most authentic and spicy Indian street food. From tangy Chaats to buttery Pav Bhaji, we bring the streets of India to your plate.</p>
+            <div class="hero-btns">
+                <a href="menu.html" class="btn btn-primary">Order Now</a>
+                <a href="#" class="btn btn-outline" style="margin-left: 15px;">Book a Table</a>
+            </div>
+        </section>
+
+        <section class="features" style="padding: 5rem 5%; background: white;">
+            <div class="section-title">
+                <h2>Why Choose Us?</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="menu-grid">
+                <div class="feature-card" style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-leaf" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We use only the freshest spices and vegetables to ensure every bite is bursting with flavor.</p>
+                </div>
+                <div class="feature-card" style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-fire" style="font-size: 3rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <h3>Authentic Taste</h3>
+                    <p>Our recipes are passed down through generations, bringing you the true soul of Indian street food.</p>
+                </div>
+                <div class="feature-card" style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-truck" style="font-size: 3rem; color: #2ecc71; margin-bottom: 1rem;"></i>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot and fresh food delivered to your doorstep in no time. Relish the chatkara anytime!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta" style="padding: 5rem 5%; background: var(--secondary-color); color: white; text-align: center;">
+            <h2>Craving for something spicy?</h2>
+            <p style="margin: 1rem 0 2rem;">Explore our wide range of Chaats, Pav Bhaji, and more.</p>
+            <a href="menu.html" class="btn btn-primary">View Full Menu</a>
+        </section>
+    </main>
+
+    <footer style="padding: 3rem 5%; background: #000; color: #888; text-align: center;">
+        <p>&copy; 2024 Chilli Chatkara. All Rights Reserved. | Designed with ❤️</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

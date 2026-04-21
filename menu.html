@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Chilli Chatkara</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="user_logo.png" alt="Chilli Chatkara Logo">
+            Chilli <span>Chatkara</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+            <a href="login.html" class="btn btn-primary">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="section-title">
+            <h2>Our Spicy Menu</h2>
+            <div class="underline"></div>
+            <p>Savor the best of Indian street flavors.</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Item 1 -->
+            <div class="food-card">
+                <img src="user_chaat.png" alt="Special Chaat" class="food-image">
+                <div class="food-info">
+                    <h3>Special Dahi Bhalla</h3>
+                    <p>Soft lentil dumplings soaked in creamy yogurt with sweet and spicy chutneys.</p>
+                    <div class="food-footer">
+                        <span class="price">₹120</span>
+                        <button class="btn btn-primary add-to-cart" data-id="1" data-name="Dahi Puri" data-price="120">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="food-card">
+                <img src="user_pav_bhaji.png" alt="Pav Bhaji" class="food-image">
+                <div class="food-info">
+                    <h3>Authentic Pav Bhaji</h3>
+                    <p>Our signature spicy mashed vegetable curry served with buttered soft pav.</p>
+                    <div class="food-footer">
+                        <span class="price">₹180</span>
+                        <button class="btn btn-primary add-to-cart" data-id="2" data-name="Pav Bhaji" data-price="180">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="food-card">
+                <img src="chaat_item.png" alt="Aloo Tikki" class="food-image">
+                <div class="food-info">
+                    <h3>Aloo Tikki Chaat</h3>
+                    <p>Golden fried potato patties topped with spicy peas curry and chutneys.</p>
+                    <div class="food-footer">
+                        <span class="price">₹100</span>
+                        <button class="btn btn-primary add-to-cart" data-id="3" data-name="Aloo Tikki" data-price="100">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="food-card">
+                <img src="chilli_chatkara_hero.png" alt="Vada Pav" class="food-image">
+                <div class="food-info">
+                    <h3>Mumbai Vada Pav</h3>
+                    <p>The classic spicy potato fritter inside a bun with dry garlic chutney.</p>
+                    <div class="food-footer">
+                        <span class="price">₹60</span>
+                        <button class="btn btn-primary add-to-cart" data-id="4" data-name="Vada Pav" data-price="60">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="food-card">
+                <img src="chaat_item.png" alt="Pani Puri" class="food-image">
+                <div class="food-info">
+                    <h3>Pani Puri (8 pcs)</h3>
+                    <p>The ultimate street food experience with spicy mint water and sweet tamarind.</p>
+                    <div class="food-footer">
+                        <span class="price">₹80</span>
+                        <button class="btn btn-primary add-to-cart" data-id="5" data-name="Pani Puri" data-price="80">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="food-card">
+                <img src="chilli_chatkara_hero.png" alt="Masala Chai" class="food-image">
+                <div class="food-info">
+                    <h3>Cutting Masala Chai</h3>
+                    <p>Hot ginger and cardamom infused tea. Perfect with any spicy snack.</p>
+                    <div class="food-footer">
+                        <span class="price">₹30</span>
+                        <button class="btn btn-primary add-to-cart" data-id="6" data-name="Masala Chai" data-price="30">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer style="padding: 3rem 5%; background: #000; color: #888; text-align: center;">
+        <p>&copy; 2024 Chilli Chatkara. All Rights Reserved.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
